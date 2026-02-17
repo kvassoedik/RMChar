@@ -1,9 +1,33 @@
 .navbar {
-    /* min-width: 700px; */
     width: 100%;
     background-color: #97CE4C;
     color: #121212;
     margin-bottom: 30px;
+    position: relative;
+    z-index: 10;
+}
+
+.navbar-inner {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.navbar-brand {
+  color: #121212;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.navbar-toggle {
+  display: none;
+  font-size: 28px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #121212;
 }
 
 footer {
@@ -54,4 +78,48 @@ footer p a, footer p a:visited {
 
 .navbar-item a:hover {
     text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-list {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+
+    background: #97CE4C;
+    flex-direction: column;
+    gap: 0;
+
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 200ms ease;
+    border-top: 1px solid rgba(18,18,18,0.2);
+
+    height: auto;
+    margin: 0;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding: 8px 0;
+  }
+
+  .navbar-item {
+    margin: 0;
+    padding: 0;
+  }
+
+  .navbar-list.open {
+    max-height: 300px;
+  }
+
+  .navbar-item a {
+    display: block;
+    text-align: center;
+    padding: 12px 0;
+  }
 }

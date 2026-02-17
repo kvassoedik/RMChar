@@ -94,6 +94,7 @@ export default function Characters() {
 
     return (
         <>
+            <h1>CHARACTERS</h1>
             <form onSubmit={handleFilter}>
                 <input placeholder="Name" type="text" name="name"></input>
                 <select placeholder="Status" name="status">

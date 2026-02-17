@@ -90,6 +90,7 @@ export default function Episodes() {
 
     return (
         <>
+            <h1>EPISODES</h1>
             <form onSubmit={handleFilter}>
                 <input placeholder="Name" type="text" name="name"></input>
                 <input placeholder="Episode" type="text" name="episode"></input>

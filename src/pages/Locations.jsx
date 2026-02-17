@@ -91,6 +91,7 @@ export default function Locations() {
 
     return (
         <>
+            <h1>LOCATIONS</h1>
             <form onSubmit={handleFilter}>
                 <input placeholder="Name" type="text" name="name"></input>
                 <input placeholder="Type" type="text" name="type"></input>
