@@ -1,0 +1,45 @@
+.character {
+    border-style: none;
+    border-radius: 10px;
+    width: 300px;
+    margin: auto;
+    display: block;
+    border-color: rgba(178,218,237, 0.5);
+    border-width: 6px;
+}
+
+.character-mini {
+    border-style: none;
+    border-radius: 10px;
+    width: 350px;
+    margin: auto;
+    display: block;
+    border-color: rgba(178,218,237, 0.5);
+    border-width: 6px;
+    padding-bottom: 25px;
+}
+
+.name {
+    text-align: center;
+}
+
+.image {
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+    width: 300px;
+    height: 300px;
+}
+
+.items {
+    list-style: none;
+    padding: 0;
+}
+
+.items a, .items a:visited {
+    color: #e89ac7;
+}
+
+.bold {
+    font-weight: 700;
+}

@@ -1,0 +1,72 @@
+h1 {
+  font-family: "Barrio", system-ui;
+  font-size: 54px;
+  text-align: center;
+}
+
+li {
+  padding: 10px;
+  margin: 10px;
+}
+
+.item {
+  padding-left: 0;
+  margin-left: 0;
+}
+
+a, a:visited {
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.loading, .error {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.error {
+  color: #f0e14a;
+}
+
+.characters, .locations, .episodes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+form {
+  text-align: center;
+}
+
+input, select {
+  height: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  border-style: solid;
+  background-color: rgba(255, 255, 255, 0.87);
+  margin-left: 10px;
+  margin-bottom: 10px;
+
+}
+
+button {
+  height: 30px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #97CE4C;
+  border-radius: 8px;
+  border-style: none;
+  padding: 5px;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+button.load-more {
+  margin: auto;
+}
